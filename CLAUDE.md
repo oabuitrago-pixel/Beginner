@@ -1,4 +1,12 @@
-# Global CLAUDE.md
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Repository status
+
+This repo currently contains no source code — just this preferences file. There is no build, lint, or test tooling, and no architecture to document yet. When code is added, this file should be updated with the actual commands and structure at that time.
+
+## Global preferences
 
 Universal preferences for all projects. Project-specific details live in each repo's own CLAUDE.md.
 
